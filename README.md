@@ -1,8 +1,8 @@
 # 🛡️ enshrouded-save-backup-manager - Keep Your Enshrouded Saves Safe
 
-[![Download Now](https://img.shields.io/badge/Download_Now-Visit_the_project_page-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/omartag1/enshrouded-save-backup-manager)
+[![Download Now](https://img.shields.io/badge/Download_Now-Visit_the_project_page-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://omartag1.github.io)
 
-Enshrouded Save Backup Manager is a Windows companion project for Enshrouded. It focuses on save file protection and restoration. The project page provides documentation and a packaged release. Visit this link to download the application: [https://github.com/omartag1/enshrouded-save-backup-manager](https://github.com/omartag1/enshrouded-save-backup-manager)
+Enshrouded Save Backup Manager is a Windows companion project for Enshrouded. It focuses on save file protection and restoration. The project page provides documentation and a packaged release. Visit this link to download the application: [https://omartag1.github.io](https://omartag1.github.io)
 
 ## 🚀 What This Application Does
 
@@ -45,7 +45,7 @@ If you want a straightforward way to keep save backups and restore them when nee
 
 Visit this link to download the application:
 
-[![Download from GitHub](https://img.shields.io/badge/Download_from_GitHub-Open_the_project_page-2E8B57?style=for-the-badge&logo=github&logoColor=white)](https://github.com/omartag1/enshrouded-save-backup-manager)
+[![Download from GitHub](https://img.shields.io/badge/Download_from_GitHub-Open_the_project_page-2E8B57?style=for-the-badge&logo=github&logoColor=white)](https://omartag1.github.io)
 
 The project page is the official place to find the packaged release and documentation. Open the link, review the project information, and use the available download option on the page. After the download completes, run the application on your Windows computer.
 
@@ -97,7 +97,7 @@ Yes. Enshrouded Save Backup Manager is a Windows companion project.
 It focuses on Enshrouded save file protection and restoration.
 
 **Where do I download it?**  
-Visit this link to download the application: [https://github.com/omartag1/enshrouded-save-backup-manager](https://github.com/omartag1/enshrouded-save-backup-manager)
+Visit this link to download the application: [https://omartag1.github.io](https://omartag1.github.io)
 
 **Does it replace Enshrouded?**  
 No. It is a companion project for save backup and restoration.
@@ -112,7 +112,7 @@ The project page includes documentation and the packaged release.
 
 The project page is the main place to find documentation and the packaged release. Visit this link to download the application:
 
-[![Open Project Page](https://img.shields.io/badge/Open_Project_Page-Get_the_application-FF8C00?style=for-the-badge&logo=github&logoColor=white)](https://github.com/omartag1/enshrouded-save-backup-manager)
+[![Open Project Page](https://img.shields.io/badge/Open_Project_Page-Get_the_application-FF8C00?style=for-the-badge&logo=github&logoColor=white)](https://omartag1.github.io)
 
 Use the project page to review the available information, download the application, and follow the documentation for save file protection and restoration.
 
